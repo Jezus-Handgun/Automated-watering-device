@@ -52,7 +52,7 @@ Automation starts **disabled**. Configure it in the panel and save settings:
 3. Set the start and stop thresholds (defaults 30% and 50%). These are relative
    calibrated values, not a measurement of volumetric water content.
 4. Set the median-filter window (default 3 samples), measurement interval
-   (10 seconds), portion (5 seconds) and soak period (300 seconds).
+   (10 seconds), portion (5 seconds) and soak period (24 hours; allowed range 1–120 hours).
 5. Choose a daily time budget, then explicitly enable automation and save.
 
 At or below the lower threshold, the controller starts a series of small

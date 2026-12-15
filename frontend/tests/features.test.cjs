@@ -16,7 +16,7 @@ function element(tag = "div") {
 }
 const defaults = { enabled: false, channel: 0, dry_raw: null, wet_raw: null,
   start_percent: 30, stop_percent: 50, sample_interval_seconds: 10, filter_samples: 3,
-  portion_seconds: 5, soak_seconds: 300, daily_limit_seconds: 120, portion_mode: "time",
+  portion_seconds: 5, soak_seconds: 86400, daily_limit_seconds: 120, portion_mode: "time",
   portion_ml: 50, flow_pulses_per_liter: null, no_flow_timeout_seconds: 5 };
 async function setup() {
   const elements = new Map();

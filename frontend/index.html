@@ -72,7 +72,7 @@
           <label>Sposób odmierzania porcji <select name="portion_mode"><option value="time">Czas</option><option id="volumeModeOption" value="volume" disabled>Objętość zmierzona (przepływomierz)</option></select></label>
           <label>Czas porcji / limit dla objętości (s) <input name="portion_seconds" type="number" min="1" max="600" required></label>
           <label>Objętość porcji (ml) <input name="portion_ml" type="number" min="1" max="5000" step="0.1" required></label>
-          <label>Przerwa na wsiąknięcie (s) <input name="soak_seconds" type="number" min="1" max="86400" required></label>
+          <label>Przerwa na wsiąknięcie (h) <input name="soak_seconds" data-scale="3600" type="number" min="1" max="120" step="1" required></label>
           <label>Dzienny budżet czasu (s, doba UTC) <input name="daily_limit_seconds" type="number" min="1" max="86400" required></label>
           <label class="check-label"><input name="enabled" type="checkbox"> Włącz automatykę po zapisaniu</label>
           <button type="submit" class="primary">Zapisz ustawienia</button>

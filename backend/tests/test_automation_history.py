@@ -29,7 +29,7 @@ def setup(store, monkeypatch):
 
 def enable(controller, **patch):
     return controller.update_settings({"dry_raw": 0.9, "wet_raw": 0.1, "filter_samples": 1,
-                                       "portion_seconds": 2, "soak_seconds": 2,
+                                       "portion_seconds": 2, "soak_seconds": 3600,
                                        "enabled": True, **patch})
 
 

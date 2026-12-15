@@ -126,6 +126,7 @@ function fillSettings(settings) {
     for (const input of form.elements) {
       if (!(input.name in settings)) continue;
       if (input.type === "checkbox") input.checked = settings[input.name];
+      else if (input.dataset.scale && settings[input.name] != null) input.value = settings[input.name] / Number(input.dataset.scale);
       else input.value = settings[input.name] ?? "";
     }
   }
@@ -141,7 +142,7 @@ function formValues(form) {
         : input.type === "number"
           ? input.value === ""
             ? null
-            : Number(input.value)
+            : Number(input.value) * Number(input.dataset.scale || 1)
           : input.value;
   }
   return values;

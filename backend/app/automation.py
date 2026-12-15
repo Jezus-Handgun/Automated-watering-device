@@ -31,7 +31,7 @@ class Settings:
     sample_interval_seconds: int = 10
     filter_samples: int = 3
     portion_seconds: int = 5
-    soak_seconds: int = 300
+    soak_seconds: int = 86400
     daily_limit_seconds: int = 120
     portion_mode: str = "time"
     portion_ml: float = 50
@@ -46,7 +46,7 @@ class Settings:
             raise ValueError("Wybierz skonfigurowany kanał czujnika wilgotności.")
         for key, low, high in (("sample_interval_seconds", 1, 3600), ("filter_samples", 1, 31),
                                ("portion_seconds", 1,
-                                600), ("soak_seconds", 1, 86400),
+                                600), ("soak_seconds", 3600, 432000),
                                ("daily_limit_seconds", 1, 86400), ("no_flow_timeout_seconds", 1, 60)):
             value = getattr(self, key)
             if type(value) is not int or not low <= value <= high:
